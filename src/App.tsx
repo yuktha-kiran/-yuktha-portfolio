@@ -139,13 +139,13 @@ export function App() {
               onOpenResume={openResume}
             />
 
+            <ExperienceSection />
+
             <SelectedWork onSelectProject={openProject} />
 
             <AboutSection />
 
             <SkillsSection />
-
-            <ExperienceSection />
 
             <AchievementsSection />
 

@@ -78,7 +78,7 @@ export function Navbar({
 
           <div className="status-pill status-pill--desktop">
             <span className="status-dot" />
-            <span>Seeking internships</span>
+            <span>Seeking Opportunities</span>
           </div>
 
           <button
