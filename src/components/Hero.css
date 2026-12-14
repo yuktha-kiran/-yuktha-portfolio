@@ -847,3 +847,57 @@
     font-size: 0.75rem;
   }
 }
+
+/* Blue Polaroid front to match the reverse side */
+
+.portrait-front {
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(123, 184, 237, 0.45),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 0% 100%,
+      rgba(153, 202, 245, 0.35),
+      transparent 38%
+    ),
+    linear-gradient(145deg, #edf6ff, #dcecff 60%, #eaf4ff);
+
+  border: 1px solid #a9cbed;
+}
+
+/* Keep the photograph natural */
+.portrait-front .portrait-media-wrap {
+  background: #dcecff;
+}
+
+/* Blue-toned Polaroid caption */
+.portrait-front .portrait-polaroid-caption {
+  background: transparent;
+  color: #173b65;
+}
+
+.portrait-front .portrait-name {
+  color: #173b65;
+}
+
+.portrait-front .portrait-details {
+  color: #526d87;
+  border-color: rgba(57, 104, 151, 0.2);
+}
+
+.portrait-front .portrait-education {
+  color: #526d87;
+}
+
+.portrait-front .portrait-flip-hint {
+  color: #52799d;
+  border-color: rgba(57, 104, 151, 0.2);
+}
+
+.portrait-front .portrait-role {
+  background: rgba(255, 255, 255, 0.65);
+  border-color: #a7cbed;
+  color: #245b91;
+}
