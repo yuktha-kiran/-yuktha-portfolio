@@ -55,7 +55,7 @@ export function SkillsSection() {
         </div>
 
         <div className="toolkit-groups">
-          {TOOL_GROUPS.map((group, index) => {
+          {TOOL_GROUPS.map((group) => {
             const tools = SKILLS.filter((skill) =>
               group.categories.includes(skill.category)
             );
