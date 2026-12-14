@@ -1,0 +1,266 @@
+
+/* =========================================
+   ACHIEVEMENTS — COMPACT EDITORIAL LAYOUT
+========================================= */
+
+.achievements-section {
+  background: #f0f6fd;
+  padding-top: 65px;
+  padding-bottom: 65px;
+  border-top: 1px solid #dce8f5;
+  border-bottom: 1px solid #dce8f5;
+}
+
+.achievements-section .section-heading-group {
+  margin-bottom: 24px;
+}
+
+.achievements-section .section-subtitle {
+  max-width: 600px;
+}
+
+/* Two contrasting panels */
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 18px;
+  margin-top: 24px;
+  align-items: stretch;
+}
+
+.achievement-panel {
+  padding: 23px;
+  border-radius: 17px;
+  min-width: 0;
+}
+
+/* Certifications — soft blue */
+
+.achievement-panel:first-child {
+  background: #dcecff;
+  border: 1px solid #c4dcf5;
+}
+
+.achievement-panel:first-child .achievement-panel-heading {
+  border-bottom-color: rgba(13, 71, 161, 0.16);
+}
+
+.achievement-panel:first-child .achievement-icon {
+  background: #ffffff;
+  color: #174f9e;
+}
+
+.achievement-panel:first-child .achievement-panel-heading h3,
+.achievement-panel:first-child .certification-card h4 {
+  color: #123765;
+}
+
+.achievement-panel:first-child .achievement-panel-heading p,
+.achievement-panel:first-child .certification-card p {
+  color: #476687;
+}
+
+.achievement-panel:first-child .certification-card {
+  border-bottom-color: rgba(13, 71, 161, 0.13);
+}
+
+.achievement-panel:first-child .achievement-index {
+  color: #1755a6;
+}
+
+/* Hackathons — deep navy */
+
+.achievement-panel:last-child {
+  background: #123f78;
+  border: 1px solid #123f78;
+  color: #ffffff;
+}
+
+.achievement-panel:last-child .achievement-panel-heading {
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.achievement-panel:last-child .achievement-icon {
+  background: rgba(255, 255, 255, 0.13);
+  color: #ffffff;
+}
+
+.achievement-panel:last-child .achievement-panel-heading h3,
+.achievement-panel:last-child .hackathon-card h4 {
+  color: #ffffff;
+}
+
+.achievement-panel:last-child .achievement-panel-heading p,
+.achievement-panel:last-child .hackathon-card p {
+  color: #d2e3f6;
+}
+
+.achievement-panel:last-child .hackathon-card {
+  border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+.achievement-panel:last-child .hackathon-project {
+  color: #a9d6ff;
+}
+
+.achievement-panel:last-child .hackathon-result {
+  color: #b9dcff;
+}
+
+.achievement-panel:last-child .hackathon-meta {
+  color: #c1d9f2;
+}
+
+.achievement-panel:last-child .winning-tag {
+  background: #d7edff;
+  color: #123f78;
+}
+
+/* Panel headings */
+
+.achievement-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid;
+}
+
+.achievement-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 11px;
+}
+
+.achievement-panel-heading h3 {
+  margin: 0;
+  font-size: 1.13rem;
+  font-weight: 700;
+}
+
+.achievement-panel-heading p {
+  margin: 4px 0 0;
+  font-size: 0.79rem;
+  line-height: 1.4;
+}
+
+/* Certifications */
+
+.certification-list,
+.hackathon-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5px;
+}
+
+.certification-card {
+  display: grid;
+  grid-template-columns: 27px minmax(0, 1fr);
+  gap: 9px;
+  padding: 14px 2px;
+  border-bottom: 1px solid;
+  transition: transform 180ms ease;
+}
+
+.certification-card:last-child,
+.hackathon-card:last-child {
+  border-bottom: none;
+}
+
+.certification-card:hover {
+  transform: translateX(4px);
+}
+
+.achievement-index {
+  padding-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+}
+
+.certification-card h4 {
+  margin: 0;
+  font-size: 0.91rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.certification-card p {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+}
+
+/* Hackathons */
+
+.hackathon-card {
+  padding: 13px 2px;
+  border-bottom: 1px solid;
+}
+
+.hackathon-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+}
+
+.winning-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.hackathon-card h4 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.hackathon-project {
+  display: inline-block;
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  line-height: 1.5;
+}
+
+.hackathon-card p {
+  margin: 6px 0 0;
+  font-size: 0.81rem;
+  line-height: 1.55;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .achievements-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .achievement-panel {
+    padding: 18px;
+  }
+
+  .achievement-panel-heading h3 {
+    font-size: 1.02rem;
+  }
+}

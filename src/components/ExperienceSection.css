@@ -1,0 +1,146 @@
+
+.experience-section {
+  background: #ffffff;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.involvement-group {
+  margin-top: 38px;
+}
+
+.leadership-group {
+  margin-top: 58px;
+}
+
+.involvement-subheading {
+  margin-bottom: 20px;
+}
+
+.involvement-kicker {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--accent-blue);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.09em;
+}
+
+.involvement-subheading h3 {
+  margin: 0;
+  color: var(--ink-primary);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.involvement-subheading p {
+  margin: 8px 0 0;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.exp-ledger {
+  border-top: 1px solid var(--border-strong);
+}
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr);
+  gap: 20px 34px;
+  padding: 27px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+  transition: background-color var(--duration-fast) ease;
+}
+
+.exp-row:hover {
+  background: var(--palette-ice);
+}
+
+.exp-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.exp-period {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.exp-right {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.exp-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.exp-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.exp-org {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-blue);
+}
+
+.exp-summary {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  max-width: 68ch;
+}
+
+.exp-highlights {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 740px) {
+  .involvement-group {
+    margin-top: 30px;
+  }
+
+  .leadership-group {
+    margin-top: 44px;
+  }
+
+  .exp-row {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 23px 5px;
+  }
+
+  .exp-left {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .exp-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

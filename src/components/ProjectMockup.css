@@ -1,0 +1,411 @@
+.mockup-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 230px;
+  background: var(--bg-paper);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition:
+    transform var(--duration-base) var(--ease-out-expo),
+    border-color var(--duration-fast) ease;
+}
+
+.project-card:hover .mockup-stage {
+  border-color: var(--border-strong);
+}
+
+/* 1. BusNett Mockup */
+.busnett-ui {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  box-shadow: 3px 3px 0 rgba(22, 22, 20, 0.08);
+  transition: transform var(--duration-base) var(--ease-out-expo);
+}
+
+.project-card:hover .busnett-ui {
+  transform: translateY(-3px);
+}
+
+.busnett-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-secondary);
+}
+
+.busnett-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-blue);
+  font-weight: 500;
+}
+
+.busnett-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+}
+
+.busnett-route {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 10px 6px;
+  border-top: 1px dashed var(--border-hairline);
+  border-bottom: 1px dashed var(--border-hairline);
+}
+
+.busnett-stop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--ink-muted);
+}
+
+.busnett-node {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--ink-primary);
+  background: var(--bg-paper);
+}
+
+.busnett-node--active {
+  border-color: var(--accent-blue);
+  background: var(--accent-blue);
+  box-shadow: 0 0 0 4px var(--accent-blue-soft);
+}
+
+.busnett-coaches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.coach-pill {
+  padding: 7px 8px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  background: var(--bg-paper);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+}
+
+.coach-bar {
+  margin-top: 5px;
+  height: 5px;
+  border-radius: 99px;
+  background: var(--bg-surface);
+  overflow: hidden;
+}
+
+.coach-fill {
+  height: 100%;
+  border-radius: 99px;
+}
+
+/* 2. DesktopRealm Mockup */
+.desktop-realm-stage {
+  position: relative;
+  min-height: 245px;
+  background-image: linear-gradient(
+      rgba(22, 22, 20, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, rgba(22, 22, 20, 0.05) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.os-window {
+  border: 1px solid var(--ink-primary);
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  box-shadow: 3px 3px 0 var(--ink-primary);
+  overflow: hidden;
+  transition: transform var(--duration-base) var(--ease-out-expo);
+}
+
+.os-window--back {
+  width: 78%;
+  margin-left: auto;
+  opacity: 0.9;
+}
+
+.os-window--front {
+  width: 82%;
+  margin-top: -28px;
+  position: relative;
+  z-index: 2;
+}
+
+.project-card:hover .os-window--front {
+  transform: translate(4px, -4px);
+}
+
+.project-card:hover .os-window--back {
+  transform: translate(-3px, 2px);
+}
+
+.os-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 9px;
+  border-bottom: 1px solid var(--ink-primary);
+  background: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+}
+
+.os-titlebar--orange {
+  background: var(--accent-orange-soft);
+}
+
+.os-body {
+  padding: 10px 11px;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--ink-secondary);
+}
+
+.os-icon-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.os-mini-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 8px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 4px;
+  background: var(--bg-paper);
+  font-size: 0.6rem;
+}
+
+/* 3. ExoSky Mockup */
+.exosky-stage {
+  background: #0a1f44;
+  color: #e3f2fd;
+  border-color: #0d47a1;
+  justify-content: space-between;
+}
+
+.exosky-sky {
+  position: relative;
+  height: 156px;
+}
+
+.exosky-sky svg {
+  width: 100%;
+  height: 100%;
+}
+
+.exosky-constellation-line {
+  stroke: rgba(141, 168, 255, 0.58);
+  stroke-width: 1.2;
+  stroke-dasharray: 3 3;
+  transition: stroke-dashoffset var(--duration-slow) ease;
+}
+
+.project-card:hover .exosky-constellation-line {
+  stroke: #9ab3ff;
+  stroke-dasharray: 0;
+}
+
+.exosky-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid rgba(247, 244, 238, 0.16);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: rgba(247, 244, 238, 0.78);
+}
+
+/* 4. Password Security Analyzer Mockup */
+.psa-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.psa-input-mock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  background: var(--bg-paper);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+}
+
+.psa-score-pill {
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--palette-ice);
+  color: var(--palette-navy);
+  font-size: 0.65rem;
+}
+
+.psa-diagnostics {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.psa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--ink-secondary);
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: var(--bg-paper);
+  border: 1px solid var(--border-hairline);
+}
+
+/* 5. Loan Made Easy Mockup */
+.loan-portal-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 3px 3px 0 rgba(234, 94, 45, 0.14);
+  transition: transform var(--duration-base) var(--ease-out-expo);
+}
+
+.project-card:hover .loan-portal-card {
+  transform: translateY(-3px);
+}
+
+.loan-portal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--ink-muted);
+}
+
+.loan-status-badge {
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(29, 138, 78, 0.12);
+  color: var(--accent-green);
+  font-weight: 500;
+}
+
+.loan-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.loan-option-tile {
+  padding: 9px 10px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  background: var(--bg-paper);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.loan-option-tile--active {
+  border-color: var(--accent-orange);
+  background: var(--accent-orange-soft);
+}
+
+.loan-step-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--ink-primary);
+}
+
+/* 6. UI Experiments Mockup */
+.lab-mosaic {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 10px;
+}
+
+.lab-tile {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  background: var(--bg-elevated);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: transform var(--duration-base) var(--ease-out-expo);
+}
+
+.project-card:hover .lab-tile:first-child {
+  transform: translateY(-2px);
+}
+
+.project-card:hover .lab-tile:last-child {
+  transform: translateY(2px);
+}
+
+.lab-Aa {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  line-height: 1;
+}
+
+.lab-swatches {
+  display: flex;
+  gap: 5px;
+}
+
+.lab-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+}

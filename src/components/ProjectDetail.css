@@ -1,0 +1,220 @@
+.case-study-page {
+  padding-block: clamp(32px, 5vw, 64px) clamp(72px, 8vw, 112px);
+}
+
+.case-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--bg-elevated);
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition:
+    border-color var(--duration-fast) ease,
+    background-color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.case-back-btn:hover {
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
+  transform: translateX(-3px);
+}
+
+.case-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(28px, 4vw, 48px);
+  align-items: center;
+  padding-bottom: clamp(32px, 4vw, 48px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.case-title {
+  margin: 12px 0 14px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+  line-height: 1.06;
+  letter-spacing: -0.028em;
+}
+
+.case-tagline {
+  margin: 0 0 22px;
+  font-size: clamp(1.06rem, 1.7vw, 1.24rem);
+  color: var(--ink-secondary);
+  line-height: 1.5;
+  max-width: 44ch;
+}
+
+.case-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  margin-bottom: 20px;
+}
+
+.case-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.case-meta-val {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.case-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 32px 44px;
+}
+
+.case-metric-box {
+  padding: 16px 18px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+}
+
+.case-metric-val {
+  margin-top: 6px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.28rem;
+  color: var(--ink-primary);
+}
+
+.case-sections {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px 40px;
+}
+
+.case-panel {
+  padding: 24px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+}
+
+.case-panel--wide {
+  grid-column: span 2;
+}
+
+.case-panel h2 {
+  margin: 6px 0 14px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: -0.015em;
+}
+
+.case-panel p {
+  margin: 0;
+  color: var(--ink-secondary);
+  line-height: 1.7;
+}
+
+.case-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink-secondary);
+  line-height: 1.62;
+}
+
+.case-pager {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.case-pager-btn {
+  flex: 1;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.case-pager-btn--next {
+  margin-left: auto;
+  text-align: right;
+  align-items: flex-end;
+}
+
+.case-pager-btn:hover {
+  border-color: var(--ink-primary);
+  transform: translateY(-2px);
+}
+
+.case-pager-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 860px) {
+  .case-hero,
+  .case-sections,
+  .case-metrics-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .case-panel--wide {
+    grid-column: span 1;
+  }
+
+  .case-pager {
+    flex-direction: column;
+  }
+
+  .case-pager-btn {
+    max-width: none;
+  }
+
+  .case-pager-btn--next {
+    margin-left: 0;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
