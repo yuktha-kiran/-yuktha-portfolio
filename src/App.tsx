@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
 import { SelectedWork } from "./components/SelectedWork";
-import { AboutSection } from "./components/AboutSection";
 import { SkillsSection } from "./components/SkillsSection";
 import { ExperienceSection } from "./components/ExperienceSection";
 import { AchievementsSection } from "./components/AchievementsSection";
@@ -142,8 +141,6 @@ export function App() {
             <ExperienceSection />
 
             <SelectedWork onSelectProject={openProject} />
-
-            <AboutSection />
 
             <SkillsSection />
 

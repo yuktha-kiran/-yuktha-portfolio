@@ -1,14 +1,13 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowUpRight, FileText, Menu, X } from "lucide-react";
 import { SITE_META } from "../data/portfolio";
 import "./Navbar.css";
 
 const NAV_ITEMS = [
-  { id: "work", label: "Work" },
-  { id: "about", label: "About" },
-  { id: "skills", label: "Toolkit" },
   { id: "experience", label: "Experience" },
+  { id: "work", label: "Projects" },
+  { id: "skills", label: "Toolkit" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -24,10 +23,41 @@ export function Navbar({
   onOpenResume,
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [showResume, setShowResume] = useState(false);
+
+  useEffect(() => {
+    const checkScroll = () => {
+      const experienceSection = document.getElementById("experience");
+
+      if (!experienceSection) {
+        setShowResume(false);
+        return;
+      }
+
+      const sectionTop = experienceSection.getBoundingClientRect().top;
+
+      setShowResume(sectionTop <= 90);
+    };
+
+    checkScroll();
+
+    window.addEventListener("scroll", checkScroll, { passive: true });
+    window.addEventListener("resize", checkScroll);
+
+    return () => {
+      window.removeEventListener("scroll", checkScroll);
+      window.removeEventListener("resize", checkScroll);
+    };
+  }, []);
 
   const navigate = (id: string) => {
     setMenuOpen(false);
     onNavigateSection(id);
+  };
+
+  const openResume = () => {
+    setMenuOpen(false);
+    onOpenResume();
   };
 
   return (
@@ -43,6 +73,7 @@ export function Navbar({
           aria-label="Yuktha — Home"
         >
           <span className="brand-glyph">✦</span>
+
           <span className="brand-text">
             <span className="brand-name">{SITE_META.name}</span>
             <span className="brand-sub">{SITE_META.handle}</span>
@@ -68,8 +99,12 @@ export function Navbar({
         <div className="nav-right">
           <button
             type="button"
-            className="y2k-pill"
-            onClick={onOpenResume}
+            className={`y2k-pill navbar-resume ${
+              showResume ? "navbar-resume--visible" : ""
+            }`}
+            onClick={openResume}
+            aria-hidden={!showResume}
+            tabIndex={showResume ? 0 : -1}
           >
             <FileText size={14} />
             <span>Resume</span>
@@ -107,18 +142,6 @@ export function Navbar({
                 </button>
               </li>
             ))}
-            <li>
-              <button
-                type="button"
-                className="mobile-drawer-btn"
-                onClick={() => {
-                  setMenuOpen(false);
-                  onOpenResume();
-                }}
-              >
-                Resume <ArrowUpRight size={15} />
-              </button>
-            </li>
           </ul>
 
           <div className="status-pill mobile-status">

@@ -80,7 +80,7 @@ export function AboutSection() {
           <aside className="about-sidebar" aria-label="Currently learning and quick notes">
             <div className="exploring-card">
               <div className="exploring-header">
-                <h3 className="exploring-title">Currently exploring</h3>
+                <h3 className="exploring-title">I'm Currently exploring</h3>
                 <span className="tag-chip tag-chip--orange">ACTIVE</span>
               </div>
 

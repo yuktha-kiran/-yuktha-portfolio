@@ -235,3 +235,49 @@
     display: block;
   }
 }
+
+/* Resume button — appears after reaching Experience */
+
+.navbar-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-7px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navbar-resume--visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+@media (max-width: 680px) {
+  .navbar-resume {
+    padding: 7px 9px;
+    font-size: 0.68rem;
+  }
+
+  .navbar-inner {
+    gap: 8px;
+  }
+
+  .nav-right {
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar-resume {
+    transition: none;
+  }
+}
